@@ -305,7 +305,7 @@ Kalori: 915
 
 Tarih: 02.12.2026
 Çorba: Köylü Çorbası
-Ana Yemek: Kadınbudu Köfte - Kornişon Turşu
+Ana Yemek: Kadınbudu Köfte (Kornişon Turşu)
 Yan Yemek: Zeytinyağlı Taze Fasulye
 Ek: Bülbül Yuvası
 Kalori: 1343
@@ -340,21 +340,21 @@ Kalori: 1075
 
 Tarih: 09.12.2026
 Çorba: Mercimek Çorbası
-Ana Yemek: Fırında Somon - Patates Garnili
+Ana Yemek: Fırında Somon (Patates Garnili)
 Yan Yemek: Akdeniz Salatası
 Ek: İrmik Helvası
 Kalori: 1239
 
 Tarih: 10.12.2026
 Çorba: Yayla Çorbası
-Ana Yemek: Kuru Köfte - Patates Garnili
+Ana Yemek: Kuru Köfte (Patates Garnili)
 Yan Yemek: Piyaz
 Ek: Kemalpaşa
 Kalori: 1208
 
 Tarih: 11.12.2026
 Çorba: Kremalı Mantar Çorbası
-Ana Yemek: Kıymalı Biber Dolması - Yoğurt Garnili
+Ana Yemek: Kıymalı Biber Dolması (Yoğurt Garnili)
 Yan Yemek: Peynirli Su Böreği
 Ek: Deveci Armut
 Kalori: 1127
@@ -368,14 +368,14 @@ Kalori: 853
 
 Tarih: 15.12.2026
 Çorba: Elvan Kız Çorbası
-Ana Yemek: Et Fajita+Patates+Lavaş
+Ana Yemek: Et Fajta+Patates+Lavaş
 Yan Yemek: Zeytinyağlı Pırasa
 Ek: Ayran
 Kalori: 895
 
 Tarih: 16.12.2026
 Çorba: Şehriye Çorbası
-Ana Yemek: Tavuk Külbastı - Patates Garnili
+Ana Yemek: Tavuk Külbastı (Patates Garnili)
 Yan Yemek: Yoğurtlu Ispanak
 Ek: Aşure
 Kalori: 1185
@@ -403,14 +403,14 @@ Kalori: 964
 
 Tarih: 22.12.2026
 Çorba: Kremalı Mantar Çorbası
-Ana Yemek: Rosto Köfte - Patates Garnili
+Ana Yemek: Rosto Köfte (Patates Garnili)
 Yan Yemek: Cevizli Erişte
 Ek: Yoğurt
 Kalori: 1152
 
 Tarih: 23.12.2026
 Çorba: Mercimek Çorbası
-Ana Yemek: Kıymalı Ispanak - Yoğurt Garnili
+Ana Yemek: Kıymalı Ispanak (Yoğurt Garnili)
 Yan Yemek: Peynirli Su Böreği
 Ek: Portakal
 Kalori: 1068
