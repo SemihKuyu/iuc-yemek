@@ -295,3 +295,164 @@ Ana Yemek: Bezelye Yemeği
 Yan Yemek: Buhara Pilavı
 Ek: Yoğurt
 Kalori: 910
+
+Tarih: 01.12.2026
+Çorba: Sebze Çorbası
+Ana Yemek: Çoban Kavurma
+Yan Yemek: Arpa Şehriye Pilavı
+Ek: Narlı Mevsim Salata
+Kalori: 915
+ 
+Tarih: 02.12.2026
+Çorba: Köylü Çorbası
+Ana Yemek: Kadınbudu Köfte - Kornişon Turşu
+Yan Yemek: Zeytinyağlı Taze Fasulye
+Ek: Bülbül Yuvası
+Kalori: 1343
+ 
+Tarih: 03.12.2026
+Çorba: Tarhana Çorbası
+Ana Yemek: Köri Soslu Tavuk
+Yan Yemek: Spagetti+Ketçap+Mayonez
+Ek: Elma
+Kalori: 1025
+ 
+Tarih: 04.12.2026
+Çorba: Mercimek Çorbası
+Ana Yemek: Patlıcan Musakka
+Yan Yemek: Pirinç Pilavı
+Ek: Cacık
+Kalori: 1008
+ 
+Tarih: 07.12.2026
+Çorba: Prenses Çorbası
+Ana Yemek: Taze Fasulye Yemeği
+Yan Yemek: İçli Köfte
+Ek: Ayran
+Kalori: 802
+ 
+Tarih: 08.12.2026
+Çorba: Ezogelin Çorbası
+Ana Yemek: Macar Gulaş
+Yan Yemek: Arpa Şehriyeli Pirinç Pilavı
+Ek: Havuç Turp Salata
+Kalori: 1075
+ 
+Tarih: 09.12.2026
+Çorba: Mercimek Çorbası
+Ana Yemek: Fırında Somon - Patates Garnili
+Yan Yemek: Akdeniz Salatası
+Ek: İrmik Helvası
+Kalori: 1239
+ 
+Tarih: 10.12.2026
+Çorba: Yayla Çorbası
+Ana Yemek: Kuru Köfte - Patates Garnili
+Yan Yemek: Piyaz
+Ek: Kemalpaşa
+Kalori: 1208
+ 
+Tarih: 11.12.2026
+Çorba: Kremalı Mantar Çorbası
+Ana Yemek: Kıymalı Biber Dolması - Yoğurt Garnili
+Yan Yemek: Peynirli Su Böreği
+Ek: Deveci Armut
+Kalori: 1127
+ 
+Tarih: 14.12.2026
+Çorba: Düğün Çorbası
+Ana Yemek: Nohut Yemeği
+Yan Yemek: Pirinç Pilavı
+Ek: Karışık Turşu
+Kalori: 853
+ 
+Tarih: 15.12.2026
+Çorba: Elvan Kız Çorbası
+Ana Yemek: Et Fajita+Patates+Lavaş
+Yan Yemek: Zeytinyağlı Pırasa
+Ek: Ayran
+Kalori: 895
+ 
+Tarih: 16.12.2026
+Çorba: Şehriye Çorbası
+Ana Yemek: Tavuk Külbastı - Patates Garnili
+Yan Yemek: Yoğurtlu Ispanak
+Ek: Aşure
+Kalori: 1185
+ 
+Tarih: 17.12.2026
+Çorba: Mercimek Çorbası
+Ana Yemek: Hamburger+Patates
+Yan Yemek: Havuç Tarator
+Ek: Meşrubat
+Kalori: 1190
+ 
+Tarih: 18.12.2026
+Çorba: Kaşarlı Domates Çorbası
+Ana Yemek: Etli Bezelye
+Yan Yemek: Peynirli Makarna
+Ek: Fıstıklı Baklava
+Kalori: 1234
+ 
+Tarih: 21.12.2026
+Çorba: Şehriyeli Tavuksuyu Çorbası
+Ana Yemek: Yeşil Mercimek Yemeği
+Yan Yemek: Bolonez Soslu Makarna
+Ek: Muz
+Kalori: 964
+ 
+Tarih: 22.12.2026
+Çorba: Kremalı Mantar Çorbası
+Ana Yemek: Rosto Köfte - Patates Garnili
+Yan Yemek: Cevizli Erişte
+Ek: Yoğurt
+Kalori: 1152
+ 
+Tarih: 23.12.2026
+Çorba: Mercimek Çorbası
+Ana Yemek: Kıymalı Ispanak - Yoğurt Garnili
+Yan Yemek: Peynirli Su Böreği
+Ek: Portakal
+Kalori: 1068
+ 
+Tarih: 24.12.2026
+Çorba: Kaşarlı Domates Çorbası
+Ana Yemek: Tavuk Fajita+Lavaş
+Yan Yemek: Zeytinyağlı Kereviz
+Ek: Ayran
+Kalori: 800
+ 
+Tarih: 25.12.2026
+Çorba: Yoğurt Çorbası
+Ana Yemek: Mantarlı Et Sote
+Yan Yemek: Pirinç Pilavı
+Ek: Fıstıklı Kadayıf
+Kalori: 1337
+ 
+Tarih: 28.12.2026
+Çorba: Düğün Çorbası
+Ana Yemek: Kuru Fasulye
+Yan Yemek: Pirinç Pilavı
+Ek: Yoğurt
+Kalori: 952
+ 
+Tarih: 29.12.2026
+Çorba: Ezogelin Çorbası
+Ana Yemek: Şehriyeli Güveç
+Yan Yemek: Zeytinyağlı Enginar
+Ek: Mısırlı Mevsim Salata
+Kalori: 965
+ 
+Tarih: 30.12.2026
+Çorba: Tarhana Çorbası
+Ana Yemek: Piliç Kavurma
+Yan Yemek: Soslu Makarna
+Ek: Sütlaç
+Kalori: 1165
+ 
+Tarih: 31.12.2026
+Çorba: Mercimek Çorbası
+Ana Yemek: Çiftlik Köfte
+Yan Yemek: Yoğurtlu Mantı
+Ek: Kivi
+Kalori: 1030
